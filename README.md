@@ -5,7 +5,7 @@ I'm a computer science student and software developer with a passion for technol
 
 In my career, I've worked on some exciting projects, including real-time communication services using WebRTC and websockets, as well as contributing to the development of internal design system libraries. I have extensive knowledge of JavaScript/TypeScript and front-end development, and I'm always looking to expand my skill set.
 
-Ever since I joined GitHub 7 years ago, I pushed 18180 commits, opened 461 issues, submitted 3745 pull requests, received 34 stars across 50 personal projects, and contributed to 39 public repositories.
+Ever since I joined GitHub 7 years ago, I pushed 18257 commits, opened 463 issues, submitted 3760 pull requests, received 34 stars across 50 personal projects, and contributed to 40 public repositories.
 
 Would you like to find me?
 
